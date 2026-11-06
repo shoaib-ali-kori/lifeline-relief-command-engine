@@ -1,0 +1,142 @@
+LIFELINE validation report (group 51)
+=====================================
+
+1. Real data:  python validator/validate.py cases.xlsx
+
+51-00  PASS
+51-01  PASS
+51-02  PASS
+51-03  PASS
+51-04  PASS
+51-05  PASS
+51-06  PASS
+51-07  PASS
+51-08  PASS
+51-09  PASS
+51-10  PASS
+51-11  PASS
+51-12  PASS
+51-13  PASS
+51-14  PASS
+51-15  PASS
+51-16  PASS
+51-17  PASS
+51-18  PASS
+51-19  PASS
+51-20  PASS
+51-21  PASS
+51-22  PASS
+51-23  PASS
+51-24  PASS
+51-25  PASS
+51-26  PASS
+51-27  PASS
+51-28  PASS
+51-29  PASS
+51-30  PASS
+51-31  PASS
+51-32  PASS
+51-33  PASS
+51-34  PASS
+51-35  PASS
+51-36  PASS
+51-37  PASS
+51-38  PASS
+51-39  PASS
+51-40  PASS
+51-41  PASS
+51-42  PASS
+51-43  PASS
+51-44  PASS
+51-45  PASS
+51-46  PASS
+51-47  PASS
+51-48  PASS
+51-49  PASS
+RESULT: PASS (50/50 cases pass)
+
+
+2. Broken copies:  python validator/tests/run_tests.py
+   (valid_* files must PASS, broken_* files must be rejected)
+
+broken_51-03_claim_wrong.xlsx                           expected REJECT -> REJECTED   OK   V5
+      - V5 claim cargo_opt is 156, recomputed 155
+broken_51-03_cover_misses.xlsx                          expected REJECT -> REJECTED   OK   V6
+      - V6 planted cover is not sensor_k distinct nodes with 2 <= k <= n/2
+broken_51-03_crate_id_repeat.xlsx                       expected REJECT -> REJECTED   OK   V3
+      - V3 crate_id not 1..n
+broken_51-03_crate_weight.xlsx                          expected REJECT -> REJECTED   OK   V2
+      - V2 crate weight outside 1..20
+broken_51-03_drum_proportional.xlsx                     expected REJECT -> REJECTED   OK   V2,V5
+      - V2 drum prices are all proportional to length
+      - V5 claim drum_opt is 630, recomputed 42
+broken_51-03_edit_bound_low.xlsx                        expected REJECT -> REJECTED   OK   V5
+      - V5 edit_bound 0 is not in [6, len(a)+len(b)]
+broken_51-03_isolated_location.xlsx                     expected REJECT -> REJECTED   OK   V4
+      - V4 network is not connected before closures
+broken_51-03_log_symbol.xlsx                            expected REJECT -> REJECTED   OK   V2
+      - V2 log has symbols outside the 38-symbol alphabet
+broken_51-03_pattern_count.xlsx                         expected REJECT -> REJECTED   OK   V5
+      - V5 a pattern count is wrong
+broken_51-03_rare_crates_gone.xlsx                      expected REJECT -> REJECTED   OK   V7
+      - V7 rare crates below 10%
+broken_51-03_ration_sum.xlsx                            expected REJECT -> REJECTED   OK   V6
+      - V6 planted rations do not add up to rations_target
+broken_51-03_road_u_after_v.xlsx                        expected REJECT -> REJECTED   OK   V3
+      - V3 a road has u >= v or an end that is not a location
+broken_51-03_safety_planted.xlsx                        expected REJECT -> REJECTED   OK   V6
+      - V6 planted assignment breaks a safety rule
+broken_51-03_tick_goes_back.xlsx                        expected REJECT -> REJECTED   OK   V2
+      - V2 ticks must start at 0 and never decrease
+broken_51-03_tour_length_wrong.xlsx                     expected REJECT -> REJECTED   OK   V6
+      - V6 tour_length 2769 but the planted tour measures 2768
+broken_51-03_tour_repeat.xlsx                           expected REJECT -> REJECTED   OK   V6
+      - V6 planted tour is not a permutation of all sites starting at site 0
+broken_51-03_wave_overlap.xlsx                          expected REJECT -> REJECTED   OK   V1,V4
+      - V1 sheet 'waves' is not sorted by case_id then second column
+      - V4 waves are not disjoint
+broken_51-03_window_too_long.xlsx                       expected REJECT -> REJECTED   OK   V2
+      - V2 a window breaks start/finish/duration/value limits
+broken_51-03_wrong_header.xlsx                          expected REJECT -> REJECTED   OK   V1
+      - V1 header of sheet 'crates' is wrong
+broken_51-25_cover_misses.xlsx                          expected REJECT -> REJECTED   OK   V6
+      - V6 planted cover misses a sensor edge
+broken_51-25_crate_id_repeat.xlsx                       expected REJECT -> REJECTED   OK   V3
+      - V3 crate_id not 1..n
+broken_51-25_crate_weight.xlsx                          expected REJECT -> REJECTED   OK   V2
+      - V2 crate weight outside 1..20
+broken_51-25_drum_proportional.xlsx                     expected REJECT -> REJECTED   OK   V2
+      - V2 drum prices are all proportional to length
+broken_51-25_edit_bound_low.xlsx                        expected REJECT -> REJECTED   OK   V5
+      - V5 edit_bound 0 is not in [6, len(a)+len(b)]
+broken_51-25_isolated_location.xlsx                     expected REJECT -> REJECTED   OK   V4
+      - V4 network is not connected before closures
+broken_51-25_log_symbol.xlsx                            expected REJECT -> REJECTED   OK   V2
+      - V2 log has symbols outside the 38-symbol alphabet
+broken_51-25_medicine_tools_gone.xlsx                   expected REJECT -> REJECTED   OK   V7
+      - V7 medicine+tool crates below 45%
+broken_51-25_pattern_count.xlsx                         expected REJECT -> REJECTED   OK   V5
+      - V5 a pattern count is wrong
+broken_51-25_ration_sum.xlsx                            expected REJECT -> REJECTED   OK   V6
+      - V6 planted rations do not add up to rations_target
+broken_51-25_road_u_after_v.xlsx                        expected REJECT -> REJECTED   OK   V3
+      - V3 a road has u >= v or an end that is not a location
+broken_51-25_safety_planted.xlsx                        expected REJECT -> REJECTED   OK   V6
+      - V6 planted assignment breaks a safety rule
+broken_51-25_tick_goes_back.xlsx                        expected REJECT -> REJECTED   OK   V2
+      - V2 ticks must start at 0 and never decrease
+broken_51-25_tour_length_wrong.xlsx                     expected REJECT -> REJECTED   OK   V6
+      - V6 tour_length 3725 but the planted tour measures 3724
+broken_51-25_tour_repeat.xlsx                           expected REJECT -> REJECTED   OK   V6
+      - V6 planted tour is not a permutation of all sites starting at site 0
+broken_51-25_wave_overlap.xlsx                          expected REJECT -> REJECTED   OK   V1,V4
+      - V1 sheet 'waves' is not sorted by case_id then second column
+      - V4 waves are not disjoint
+broken_51-25_window_too_long.xlsx                       expected REJECT -> REJECTED   OK   V2
+      - V2 a window breaks start/finish/duration/value limits
+broken_51-25_wrong_header.xlsx                          expected REJECT -> REJECTED   OK   V1
+      - V1 header of sheet 'crates' is wrong
+valid_51-03.xlsx                                        expected PASS   -> PASS   OK
+valid_51-25.xlsx                                        expected PASS   -> PASS   OK
+
+39 test files, 0 not behaving as expected
