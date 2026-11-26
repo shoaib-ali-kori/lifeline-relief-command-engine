@@ -1,0 +1,19 @@
+LIFELINE relief plan - case 51-46 (tier X, Landslide Corridor)
+
+A  Truck: load 2042 of 2927 crates, 16448 of 16448 kg, total value 87425. Greedy by value per kg would give 87424 (0.0% less).
+B  Routes: 4 closure waves. HQ reaches 1865 of 1865 places with all roads open and 5 after the last wave.
+     none    1050: cost 28864 (1850 roads); 201: cost 10253 (643 roads); 753: cost 23583 (1507 roads)
+     wave 1  1050: no route; 201: no route; 753: no route
+     wave 2  1050: no route; 201: no route; 753: no route
+     wave 3  1050: no route; 201: no route; 753: no route
+     wave 4  1050: no route; 201: no route; 753: no route
+   Nearest target is about 171 hour(s) away with all roads open; 498 loaded crate(s) would spoil on the way (value 8451).
+F  Cable: after the last wave 5 places can be linked with 4 roads, total cable cost 82 (with all roads open: 1865 places, cost 93191).
+C  Rescue windows: staff 102 of 1125 windows at most (compatible). With values, the best total is 3655 using 94 windows (greedy by value would be 74.9% lower).
+D  Alarms: 2171 alarms, answered by tick 2170. Longest waiting line 455, mean wait 222.7 ticks (0.2 for priority 8 to 10, 275.4 for the rest).
+E  Radio: 4 of 6 phrases occur (counts [194, 2, 1, 0, 1, 0]). Reports differ by 167 edits (bound 167). Huffman code: 378912 bits instead of 470838 (saves 19.5%).
+G  Chains and cuts: 288 stages need 1337672 multiplications (left to right: 32597348). Drum of length 1786: best price 7144 (greedy: 7144).
+H  Hard questions: safety rules sat (44 switches, 96 rules); ration selection found (target 13606); tour through 338 sites: length 18576 by nn + 2-opt (planted tour 18576); sensors: cover of size at most 72 found (size 72) (2-approximation gives 126).
+I  Nearest sites: closest pair is sites 31 and 212, squared distance 16. Checksum: product of two 23416-digit numbers has 46832 digits.
+
+All 34 runs passed their checks.

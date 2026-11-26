@@ -1,0 +1,19 @@
+LIFELINE relief plan - case 51-41 (tier L, Outbreak Camp)
+
+A  Truck: load 1117 of 1489 crates, 10739 of 10739 kg, total value 62673. Greedy by value per kg would give 62673 (0.0% less).
+B  Routes: 3 closure waves. HQ reaches 1830 of 1830 places with all roads open and 1636 after the last wave.
+     none    639: cost 434 (14 roads); 973: cost 326 (8 roads); 25: cost 239 (4 roads)
+     wave 1  639: cost 625 (21 roads); 973: no route; 25: cost 239 (4 roads)
+     wave 2  639: cost 629 (17 roads); 973: no route; 25: cost 369 (11 roads)
+     wave 3  639: cost 629 (17 roads); 973: no route; 25: cost 369 (11 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.2 times the cheapest.
+   Nearest target is about 4 hour(s) away with all roads open; 9 loaded crate(s) would spoil on the way (value 354).
+F  Cable: after the last wave 1636 places can be linked with 1635 roads, total cable cost 76409 (with all roads open: 1830 places, cost 82860).
+C  Rescue windows: staff 126 of 2063 windows at most (compatible). With values, the best total is 4996 using 114 windows (greedy by value would be 84.0% lower).
+D  Alarms: 3586 alarms, answered by tick 3585. Longest waiting line 1289, mean wait 651.8 ticks (0.2 for priority 8 to 10, 807.1 for the rest).
+E  Radio: 4 of 6 phrases occur (counts [1704, 1244, 0, 1, 1, 0]). Reports differ by 97 edits (bound 97). Huffman code: 137770 bits instead of 294960 (saves 53.3%).
+G  Chains and cuts: 159 stages need 996760 multiplications (left to right: 37009050). Drum of length 1406: best price 9842 (greedy: 9842).
+H  Hard questions: safety rules sat (24 switches, 71 rules); ration selection found (target 14325); tour through 365 sites: length 19260 by nn + 2-opt (planted tour 19260); sensors: cover of size at most 125 found (size 115) (2-approximation gives 206).
+I  Nearest sites: closest pair is sites 151 and 223, squared distance 8. Checksum: product of two 11912-digit numbers has 23824 digits.
+
+All 33 runs passed their checks.

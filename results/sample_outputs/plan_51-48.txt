@@ -1,0 +1,21 @@
+LIFELINE relief plan - case 51-48 (tier X, Delta Flood)
+
+A  Truck: load 409 of 796 crates, 3441 of 3441 kg, total value 22151. Greedy by value per kg would give 22146 (0.0% less).
+B  Routes: 5 closure waves. HQ reaches 2819 of 2819 places with all roads open and 2105 after the last wave.
+     none    2280: cost 25 (5 roads); 62: cost 375 (6 roads); 2520: cost 4728 (243 roads)
+     wave 1  2280: cost 25 (5 roads); 62: cost 375 (6 roads); 2520: no route
+     wave 2  2280: cost 25 (5 roads); 62: cost 375 (6 roads); 2520: no route
+     wave 3  2280: cost 25 (5 roads); 62: cost 532 (13 roads); 2520: no route
+     wave 4  2280: cost 25 (5 roads); 62: cost 594 (14 roads); 2520: no route
+     wave 5  2280: cost 25 (5 roads); 62: cost 648 (18 roads); 2520: no route
+     Fewest roads is not cheapest: the fewest-roads route can cost 4.8 times the cheapest.
+   Nearest target is about 1 hour(s) away with all roads open; 1 loaded crate(s) would spoil on the way (value 52).
+F  Cable: after the last wave 2105 places can be linked with 2104 roads, total cable cost 88601 (with all roads open: 2819 places, cost 114362).
+C  Rescue windows: staff 98 of 1206 windows at most (compatible). With values, the best total is 3749 using 91 windows (greedy by value would be 83.7% lower).
+D  Alarms: 4722 alarms, answered by tick 4721. Longest waiting line 1469, mean wait 758.3 ticks (0.2 for priority 8 to 10, 939.5 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [504, 5, 0, 0, 1, 0]). Reports differ by 146 edits (bound 146). Huffman code: 238766 bits instead of 333042 (saves 28.3%).
+G  Chains and cuts: 114 stages need 507748 multiplications (left to right: 16983540). Drum of length 1513: best price 2521 (greedy: 2521).
+H  Hard questions: safety rules sat (31 switches, 150 rules); ration selection found (target 17205); tour through 333 sites: length 18492 by nn + 2-opt (planted tour 18492); sensors: cover of size at most 21 found (size 21) (2-approximation gives 40).
+I  Nearest sites: closest pair is sites 269 and 272, squared distance 2. Checksum: product of two 6368-digit numbers has 12736 digits.
+
+All 33 runs passed their checks.

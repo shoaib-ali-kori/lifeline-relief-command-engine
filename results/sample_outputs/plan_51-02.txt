@@ -1,0 +1,19 @@
+LIFELINE relief plan - case 51-02 (tier S, Coastal Cyclone)
+
+A  Truck: load 7 of 12 crates, 75 of 76 kg, total value 415. Greedy by value per kg would give 411 (1.0% less).
+B  Routes: 3 closure waves. HQ reaches 6 of 6 places with all roads open and 6 after the last wave.
+     none    3: cost 34 (1 road); 4: cost 52 (2 roads); 5: cost 67 (2 roads)
+     wave 1  3: cost 34 (1 road); 4: cost 52 (2 roads); 5: cost 67 (2 roads)
+     wave 2  3: cost 96 (3 roads); 4: cost 52 (2 roads); 5: cost 67 (2 roads)
+     wave 3  3: cost 96 (3 roads); 4: cost 52 (2 roads); 5: cost 67 (2 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.4 times the cheapest.
+   Nearest target is about 1 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 6 places can be linked with 5 roads, total cable cost 240 (with all roads open: 6 places, cost 164).
+C  Rescue windows: staff 4 of 12 windows at most (compatible). With values, the best total is 343 using 4 windows (greedy by value would be 18.1% lower).
+D  Alarms: 19 alarms, answered by tick 18. Longest waiting line 10, mean wait 3.7 ticks (0.0 for priority 8 to 10, 4.4 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [1, 1, 0, 0, 1, 0]). Reports differ by 2 edits (bound 2). Huffman code: 1776 bits instead of 2040 (saves 12.9%).
+G  Chains and cuts: 8 stages need 1223694 multiplications (left to right: 2643270). Drum of length 14: best price 1120 (greedy: 1120).
+H  Hard questions: safety rules sat (12 switches, 32 rules); ration selection found (target 5717); tour through 5 sites: length 2272 by held-karp (exact) (planted tour 2272); sensors: cover of size at most 3 found (size 3) (2-approximation gives 6).
+I  Nearest sites: closest pair is sites 1 and 4, squared distance 36584. Checksum: product of two 96-digit numbers has 192 digits.
+
+All 43 runs passed their checks.

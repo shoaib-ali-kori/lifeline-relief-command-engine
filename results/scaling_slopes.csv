@@ -1,0 +1,57 @@
+exp,algorithm,points,slope_all_points,slope_last_4_points
+A1,greedy by value per kg,5,1.01,0.98
+A1,knapsack DP (table),5,2.0,1.93
+A1,knapsack DP (value only),5,2.0,1.96
+A2,knapsack DP (table),5,0.99,0.98
+A5,brute force,5,11.51,12.75
+B1,bellman-ford,5,1.13,1.16
+B1,dijkstra array,5,2.03,2.02
+B1,dijkstra heap,5,1.14,1.14
+B2,dijkstra array,5,1.76,1.71
+B2,dijkstra heap,5,1.17,1.17
+B4,dijkstra array,3,2.55,2.55
+B4,dijkstra heap,3,2.31,2.31
+C1,DP (binary search),7,1.14,1.15
+C1,greedy count,7,1.14,1.21
+C2,DP O(n^2),5,2.09,2.09
+C3,brute force,7,3.64,4.08
+D2,binary heap,11,1.15,1.14
+D2,bucket queue,11,1.06,1.18
+D2,linear scan,9,1.95,2.03
+E1,kmp (random log),5,0.99,0.99
+E1,naive (random log),5,1.02,1.02
+E2,kmp (near-miss log),5,0.99,1.0
+E2,naive (near-miss log),5,1.01,1.0
+E3,edit table + script,5,2.1,2.14
+E3,edit two rows,5,2.13,2.15
+E3,hirschberg script,5,2.01,2.05
+E5,edit table + script,5,1.1,0.72
+E5,plain recursion,5,13.61,15.15
+F1,kruskal,6,1.08,1.14
+F1,prim + heap,6,1.2,1.26
+F2,kruskal,4,2.31,2.31
+F2,prim + array,4,2.91,2.91
+F2,prim + heap,4,2.63,2.63
+G1,matrix chain DP,5,2.9,2.97
+G3,drum DP,6,2.05,2.1
+G3,drum greedy,6,1.14,1.09
+G5,chain plain recursion,6,8.64,10.44
+G5,matrix chain DP,6,2.27,2.25
+H1,dpll ratio 2.5,4,1.17,1.17
+H1,dpll ratio 4.3,4,1.68,1.68
+H1,dpll ratio 5.5,4,2.06,2.06
+H3,brute force (no solution),6,9.97,11.58
+H3,dpll (no solution),6,0.95,0.72
+H4,subset sum bit rows,5,0.33,0.21
+H4,subset sum table,5,1.13,1.14
+H5,brute force tour,5,11.69,13.22
+H5,held-karp,5,10.32,11.33
+H6,NN + 2-opt (2-opt step only),5,2.23,2.22
+H6,nearest neighbour,5,2.03,2.06
+H9,"cover search tree (graph 0, best k=26)",6,2.59,2.37
+H9,"cover search tree (graph 1, best k=27)",6,-2.36,-8.82
+H9,"cover search tree (graph 2, best k=26)",6,-1.81,-7.76
+I1,closest pair brute force,8,2.03,2.02
+I1,closest pair divide and conquer,11,1.09,1.16
+I2,karatsuba,9,1.53,1.59
+I2,schoolbook,9,2.0,2.0

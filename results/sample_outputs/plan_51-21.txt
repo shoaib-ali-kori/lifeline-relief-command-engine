@@ -1,0 +1,21 @@
+LIFELINE relief plan - case 51-21 (tier M, Urban Flash Flood)
+
+A  Truck: load 52 of 183 crates, 273 of 273 kg, total value 2077. Greedy by value per kg would give 2070 (0.3% less).
+B  Routes: 5 closure waves. HQ reaches 75 of 75 places with all roads open and 69 after the last wave.
+     none    23: cost 153 (5 roads); 12: cost 110 (3 roads); 60: cost 139 (3 roads)
+     wave 1  23: cost 153 (5 roads); 12: cost 110 (3 roads); 60: cost 139 (3 roads)
+     wave 2  23: cost 153 (5 roads); 12: cost 110 (3 roads); 60: cost 139 (3 roads)
+     wave 3  23: cost 153 (5 roads); 12: cost 110 (3 roads); 60: cost 139 (3 roads)
+     wave 4  23: cost 153 (5 roads); 12: cost 110 (3 roads); 60: cost 139 (3 roads)
+     wave 5  23: cost 153 (5 roads); 12: cost 110 (3 roads); 60: cost 139 (3 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 2 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 69 places can be linked with 68 roads, total cable cost 2027 (with all roads open: 75 places, cost 2061).
+C  Rescue windows: staff 46 of 290 windows at most (compatible). With values, the best total is 1903 using 43 windows (greedy by value would be 76.9% lower).
+D  Alarms: 236 alarms, answered by tick 236. Longest waiting line 94, mean wait 50.3 ticks (0.3 for priority 8 to 10, 61.8 for the rest).
+E  Radio: 2 of 6 phrases occur (counts [32, 1, 0, 0, 0, 0]). Reports differ by 3 edits (bound 3). Huffman code: 45101 bits instead of 53076 (saves 15.0%).
+G  Chains and cuts: 30 stages need 160540 multiplications (left to right: 5668218). Drum of length 80: best price 1840 (greedy: 1840).
+H  Hard questions: safety rules sat (21 switches, 86 rules); ration selection found (target 8957); tour through 11 sites: length 3610 by held-karp (exact) (planted tour 3610); sensors: cover of size at most 9 found (size 9) (2-approximation gives 16).
+I  Nearest sites: closest pair is sites 7 and 8, squared distance 5924. Checksum: product of two 1464-digit numbers has 2927 digits.
+
+All 35 runs passed their checks.

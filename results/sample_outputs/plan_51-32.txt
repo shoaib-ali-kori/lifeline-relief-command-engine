@@ -1,0 +1,20 @@
+LIFELINE relief plan - case 51-32 (tier M, Coastal Cyclone)
+
+A  Truck: load 42 of 88 crates, 326 of 326 kg, total value 2151. Greedy by value per kg would give 2151 (0.0% less).
+B  Routes: 4 closure waves. HQ reaches 135 of 135 places with all roads open and 60 after the last wave.
+     none    52: cost 159 (6 roads); 117: cost 279 (8 roads); 134: cost 140 (3 roads)
+     wave 1  52: cost 159 (6 roads); 117: cost 340 (11 roads); 134: cost 140 (3 roads)
+     wave 2  52: cost 175 (5 roads); 117: cost 367 (12 roads); 134: cost 140 (3 roads)
+     wave 3  52: no route; 117: no route; 134: cost 140 (3 roads)
+     wave 4  52: no route; 117: no route; 134: cost 140 (3 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 3 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 60 places can be linked with 59 roads, total cable cost 2598 (with all roads open: 135 places, cost 5643).
+C  Rescue windows: staff 13 of 134 windows at most (compatible). With values, the best total is 646 using 10 windows (greedy by value would be 44.0% lower).
+D  Alarms: 721 alarms, answered by tick 720. Longest waiting line 271, mean wait 138.1 ticks (0.2 for priority 8 to 10, 165.9 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [2, 1, 0, 0, 1, 0]). Reports differ by 21 edits (bound 21). Huffman code: 10811 bits instead of 12300 (saves 12.1%).
+G  Chains and cuts: 17 stages need 145216 multiplications (left to right: 2443041). Drum of length 192: best price 1536 (greedy: 1536).
+H  Hard questions: safety rules sat (22 switches, 80 rules); ration selection found (target 3415); tour through 13 sites: length 3724 by held-karp (exact) (planted tour 3724); sensors: cover of size at most 4 found (size 4) (2-approximation gives 8).
+I  Nearest sites: closest pair is sites 9 and 10, squared distance 149. Checksum: product of two 704-digit numbers has 1407 digits.
+
+All 35 runs passed their checks.

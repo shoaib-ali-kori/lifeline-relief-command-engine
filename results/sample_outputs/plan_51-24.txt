@@ -1,0 +1,20 @@
+LIFELINE relief plan - case 51-24 (tier M, Delta Flood)
+
+A  Truck: load 130 of 180 crates, 1278 of 1278 kg, total value 7198. Greedy by value per kg would give 7193 (0.1% less).
+B  Routes: 4 closure waves. HQ reaches 146 of 146 places with all roads open and 132 after the last wave.
+     none    99: cost 235 (8 roads); 24: cost 156 (3 roads); 105: cost 260 (10 roads)
+     wave 1  99: cost 250 (7 roads); 24: cost 156 (3 roads); 105: cost 260 (10 roads)
+     wave 2  99: cost 250 (7 roads); 24: cost 156 (3 roads); 105: no route
+     wave 3  99: cost 348 (13 roads); 24: cost 202 (7 roads); 105: no route
+     wave 4  99: cost 459 (17 roads); 24: cost 202 (7 roads); 105: no route
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 3 hour(s) away with all roads open; 1 loaded crate(s) would spoil on the way (value 36).
+F  Cable: after the last wave 132 places can be linked with 131 roads, total cable cost 5287 (with all roads open: 146 places, cost 4968).
+C  Rescue windows: staff 37 of 173 windows at most (compatible). With values, the best total is 1614 using 34 windows (greedy by value would be 62.9% lower).
+D  Alarms: 923 alarms, answered by tick 922. Longest waiting line 215, mean wait 108.7 ticks (0.1 for priority 8 to 10, 133.6 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [44, 1, 1, 0, 0, 0]). Reports differ by 8 edits (bound 8). Huffman code: 37552 bits instead of 50538 (saves 25.7%).
+G  Chains and cuts: 56 stages need 263734 multiplications (left to right: 9905718). Drum of length 183: best price 2286 (greedy: 2286).
+H  Hard questions: safety rules sat (44 switches, 235 rules); ration selection found (target 6322); tour through 15 sites: length 4768 by held-karp (exact) (planted tour 5182); sensors: cover of size at most 13 found (size 12) (2-approximation gives 24).
+I  Nearest sites: closest pair is sites 2 and 13, squared distance 1730. Checksum: product of two 1440-digit numbers has 2880 digits.
+
+All 35 runs passed their checks.

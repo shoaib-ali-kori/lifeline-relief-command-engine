@@ -1,0 +1,19 @@
+LIFELINE relief plan - case 51-29 (tier M, Outbreak Camp)
+
+A  Truck: load 66 of 127 crates, 627 of 627 kg, total value 3934. Greedy by value per kg would give 3934 (0.0% less).
+B  Routes: 4 closure waves. HQ reaches 98 of 98 places with all roads open and 49 after the last wave.
+     none    14: cost 110 (4 roads); 57: cost 203 (6 roads); 8: cost 133 (3 roads)
+     wave 1  14: cost 119 (4 roads); 57: cost 203 (6 roads); 8: cost 185 (6 roads)
+     wave 2  14: cost 119 (4 roads); 57: cost 203 (6 roads); 8: cost 185 (6 roads)
+     wave 3  14: cost 119 (4 roads); 57: no route; 8: no route
+     wave 4  14: cost 225 (7 roads); 57: no route; 8: no route
+   Nearest target is about 2 hour(s) away with all roads open; 1 loaded crate(s) would spoil on the way (value 51).
+F  Cable: after the last wave 49 places can be linked with 48 roads, total cable cost 1789 (with all roads open: 98 places, cost 3277).
+C  Rescue windows: staff 31 of 269 windows at most (compatible). With values, the best total is 1346 using 31 windows (greedy by value would be 69.2% lower).
+D  Alarms: 845 alarms, answered by tick 844. Longest waiting line 369, mean wait 188.4 ticks (0.3 for priority 8 to 10, 238.5 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [262, 235, 0, 0, 0, 1]). Reports differ by 1 edits (bound 1). Huffman code: 33477 bits instead of 57342 (saves 41.6%).
+G  Chains and cuts: 33 stages need 296596 multiplications (left to right: 6575958). Drum of length 141: best price 1128 (greedy: 1128).
+H  Hard questions: safety rules sat (27 switches, 126 rules); ration selection found (target 8310); tour through 14 sites: length 4512 by held-karp (exact) (planted tour 4574); sensors: cover of size at most 9 found (size 8) (2-approximation gives 14).
+I  Nearest sites: closest pair is sites 3 and 11, squared distance 1960. Checksum: product of two 1016-digit numbers has 2031 digits.
+
+All 35 runs passed their checks.

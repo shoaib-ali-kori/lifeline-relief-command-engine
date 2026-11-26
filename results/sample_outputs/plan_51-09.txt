@@ -1,0 +1,19 @@
+LIFELINE relief plan - case 51-09 (tier S, Urban Flash Flood)
+
+A  Truck: load 7 of 17 crates, 61 of 61 kg, total value 411. Greedy by value per kg would give 393 (4.4% less).
+B  Routes: 3 closure waves. HQ reaches 9 of 9 places with all roads open and 9 after the last wave.
+     none    2: cost 49 (3 roads); 3: cost 13 (1 road); 5: cost 15 (1 road)
+     wave 1  2: cost 49 (3 roads); 3: cost 13 (1 road); 5: cost 15 (1 road)
+     wave 2  2: cost 49 (3 roads); 3: cost 13 (1 road); 5: cost 15 (1 road)
+     wave 3  2: cost 49 (3 roads); 3: cost 13 (1 road); 5: cost 15 (1 road)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 1 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 9 places can be linked with 8 roads, total cable cost 210 (with all roads open: 9 places, cost 170).
+C  Rescue windows: staff 4 of 8 windows at most (compatible). With values, the best total is 285 using 4 windows (greedy by value would be 0.0% lower).
+D  Alarms: 12 alarms, answered by tick 12. Longest waiting line 2, mean wait 0.2 ticks (0.0 for priority 8 to 10, 0.3 for the rest).
+E  Radio: 2 of 6 phrases occur (counts [1, 1, 0, 0, 0, 0]). Reports differ by 3 edits (bound 3). Huffman code: 1406 bits instead of 1914 (saves 26.5%).
+G  Chains and cuts: 5 stages need 140952 multiplications (left to right: 334698). Drum of length 11: best price 902 (greedy: 902).
+H  Hard questions: safety rules sat (14 switches, 83 rules); ration selection found (target 2242); tour through 8 sites: length 2436 by held-karp (exact) (planted tour 2436); sensors: cover of size at most 3 found (size 3) (2-approximation gives 4).
+I  Nearest sites: closest pair is sites 1 and 3, squared distance 3625. Checksum: product of two 136-digit numbers has 272 digits.
+
+All 43 runs passed their checks.

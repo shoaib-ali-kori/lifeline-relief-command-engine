@@ -1,0 +1,20 @@
+LIFELINE relief plan - case 51-25 (tier M, Mountain Earthquake)
+
+A  Truck: load 36 of 60 crates, 331 of 331 kg, total value 2043. Greedy by value per kg would give 2036 (0.3% less).
+B  Routes: 4 closure waves. HQ reaches 147 of 147 places with all roads open and 88 after the last wave.
+     none    115: cost 112 (6 roads); 50: cost 49 (3 roads); 28: cost 102 (4 roads)
+     wave 1  115: cost 155 (7 roads); 50: cost 49 (3 roads); 28: cost 193 (5 roads)
+     wave 2  115: cost 155 (7 roads); 50: cost 49 (3 roads); 28: cost 231 (10 roads)
+     wave 3  115: cost 155 (7 roads); 50: cost 49 (3 roads); 28: cost 252 (12 roads)
+     wave 4  115: cost 414 (13 roads); 50: cost 470 (16 roads); 28: cost 283 (10 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.2 times the cheapest.
+   Nearest target is about 1 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 88 places can be linked with 87 roads, total cable cost 4620 (with all roads open: 147 places, cost 6566).
+C  Rescue windows: staff 37 of 245 windows at most (compatible). With values, the best total is 1408 using 32 windows (greedy by value would be 58.2% lower).
+D  Alarms: 841 alarms, answered by tick 856. Longest waiting line 265, mean wait 118.6 ticks (28.2 for priority 8 to 10, 247.9 for the rest).
+E  Radio: 2 of 6 phrases occur (counts [19, 1, 0, 0, 0, 0]). Reports differ by 6 edits (bound 6). Huffman code: 18143 bits instead of 21336 (saves 15.0%).
+G  Chains and cuts: 16 stages need 150870 multiplications (left to right: 331111). Drum of length 95: best price 1615 (greedy: 1615).
+H  Hard questions: safety rules sat (43 switches, 118 rules); ration selection found (target 10498); tour through 10 sites: length 3724 by held-karp (exact) (planted tour 3724); sensors: cover of size at most 3 found (size 3) (2-approximation gives 6).
+I  Nearest sites: closest pair is sites 0 and 6, squared distance 6485. Checksum: product of two 480-digit numbers has 959 digits.
+
+All 35 runs passed their checks.

@@ -1,0 +1,20 @@
+LIFELINE relief plan - case 51-14 (tier S, Coastal Cyclone)
+
+A  Truck: load 5 of 15 crates, 27 of 28 kg, total value 222. Greedy by value per kg would give 187 (15.8% less).
+B  Routes: 4 closure waves. HQ reaches 11 of 11 places with all roads open and 9 after the last wave.
+     none    6: cost 81 (4 roads); 5: cost 71 (3 roads); 10: cost 26 (1 road)
+     wave 1  6: cost 89 (3 roads); 5: cost 93 (4 roads); 10: cost 26 (1 road)
+     wave 2  6: cost 89 (3 roads); 5: cost 98 (3 roads); 10: cost 26 (1 road)
+     wave 3  6: cost 89 (3 roads); 5: no route; 10: cost 26 (1 road)
+     wave 4  6: cost 89 (3 roads); 5: no route; 10: cost 26 (1 road)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 1 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 9 places can be linked with 8 roads, total cable cost 354 (with all roads open: 11 places, cost 383).
+C  Rescue windows: staff 4 of 16 windows at most (compatible). With values, the best total is 282 using 4 windows (greedy by value would be 14.2% lower).
+D  Alarms: 33 alarms, answered by tick 32. Longest waiting line 15, mean wait 7.4 ticks (0.5 for priority 8 to 10, 8.9 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [2, 1, 1, 0, 0, 0]). Reports differ by 2 edits (bound 2). Huffman code: 2607 bits instead of 2994 (saves 12.9%).
+G  Chains and cuts: 5 stages need 48624 multiplications (left to right: 255480). Drum of length 9: best price 396 (greedy: 396).
+H  Hard questions: safety rules sat (11 switches, 47 rules); ration selection found (target 2547); tour through 7 sites: length 2246 by held-karp (exact) (planted tour 2246); sensors: cover of size at most 3 found (size 3) (2-approximation gives 6).
+I  Nearest sites: closest pair is sites 0 and 6, squared distance 5305. Checksum: product of two 120-digit numbers has 240 digits.
+
+All 43 runs passed their checks.

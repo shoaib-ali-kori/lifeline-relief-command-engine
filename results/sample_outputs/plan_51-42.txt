@@ -1,0 +1,20 @@
+LIFELINE relief plan - case 51-42 (tier L, Delta Flood)
+
+A  Truck: load 659 of 1248 crates, 5352 of 5352 kg, total value 34600. Greedy by value per kg would give 34600 (0.0% less).
+B  Routes: 4 closure waves. HQ reaches 944 of 944 places with all roads open and 446 after the last wave.
+     none    225: cost 404 (14 roads); 239: cost 448 (10 roads); 465: cost 274 (7 roads)
+     wave 1  225: cost 440 (8 roads); 239: no route; 465: cost 301 (8 roads)
+     wave 2  225: cost 440 (8 roads); 239: no route; 465: cost 301 (8 roads)
+     wave 3  225: cost 440 (8 roads); 239: no route; 465: cost 301 (8 roads)
+     wave 4  225: cost 548 (13 roads); 239: no route; 465: cost 301 (8 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 5 hour(s) away with all roads open; 3 loaded crate(s) would spoil on the way (value 91).
+F  Cable: after the last wave 446 places can be linked with 445 roads, total cable cost 22017 (with all roads open: 944 places, cost 43413).
+C  Rescue windows: staff 136 of 2306 windows at most (compatible). With values, the best total is 5437 using 127 windows (greedy by value would be 87.5% lower).
+D  Alarms: 4539 alarms, answered by tick 4538. Longest waiting line 977, mean wait 513.2 ticks (0.2 for priority 8 to 10, 648.1 for the rest).
+E  Radio: 5 of 6 phrases occur (counts [21, 1, 1, 0, 1, 1]). Reports differ by 58 edits (bound 58). Huffman code: 213701 bits instead of 279120 (saves 23.4%).
+G  Chains and cuts: 125 stages need 496142 multiplications (left to right: 18913864). Drum of length 1188: best price 7128 (greedy: 7128).
+H  Hard questions: safety rules sat (22 switches, 61 rules); ration selection found (target 15085); tour through 419 sites: length 21078 by nn + 2-opt (planted tour 21078); sensors: cover of size at most 167 found (size 157) (2-approximation gives 258).
+I  Nearest sites: closest pair is sites 87 and 336, squared distance 2. Checksum: product of two 9984-digit numbers has 19968 digits.
+
+All 35 runs passed their checks.

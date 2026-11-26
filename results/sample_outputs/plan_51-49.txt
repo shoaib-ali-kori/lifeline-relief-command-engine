@@ -1,0 +1,19 @@
+LIFELINE relief plan - case 51-49 (tier X, Mountain Earthquake)
+
+A  Truck: load 739 of 1470 crates, 6217 of 6217 kg, total value 40400. Greedy by value per kg would give 40395 (0.0% less).
+B  Routes: 3 closure waves. HQ reaches 1338 of 1338 places with all roads open and 59 after the last wave.
+     none    267: cost 362 (13 roads); 1190: cost 161 (4 roads); 1065: cost 240 (5 roads)
+     wave 1  267: cost 417 (8 roads); 1190: cost 166 (5 roads); 1065: cost 240 (5 roads)
+     wave 2  267: cost 417 (8 roads); 1190: cost 166 (5 roads); 1065: cost 240 (5 roads)
+     wave 3  267: no route; 1190: no route; 1065: no route
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.2 times the cheapest.
+   Nearest target is about 3 hour(s) away with all roads open; 2 loaded crate(s) would spoil on the way (value 105).
+F  Cable: after the last wave 59 places can be linked with 58 roads, total cable cost 2479 (with all roads open: 1338 places, cost 63511).
+C  Rescue windows: staff 116 of 1576 windows at most (compatible). With values, the best total is 4590 using 110 windows (greedy by value would be 87.9% lower).
+D  Alarms: 2549 alarms, answered by tick 2647. Longest waiting line 1143, mean wait 470.4 ticks (189.3 for priority 8 to 10, 937.3 for the rest).
+E  Radio: 2 of 6 phrases occur (counts [83427, 82589, 0, 0, 0, 0]). Reports differ by 52 edits (bound 52). Huffman code: 86416 bits instead of 505584 (saves 82.9%).
+G  Chains and cuts: 242 stages need 1886796 multiplications (left to right: 51782123). Drum of length 852: best price 3408 (greedy: 3408).
+H  Hard questions: safety rules sat (32 switches, 90 rules); ration selection found (target 12347); tour through 407 sites: length 21100 by nn + 2-opt (planted tour 21100); sensors: cover of size at most 79 found (size 73) (2-approximation gives 122).
+I  Nearest sites: closest pair is sites 36 and 98, squared distance 5. Checksum: product of two 11760-digit numbers has 23520 digits.
+
+All 34 runs passed their checks.

@@ -1,0 +1,21 @@
+LIFELINE relief plan - case 51-28 (tier M, Landslide Corridor)
+
+A  Truck: load 26 of 55 crates, 152 of 152 kg, total value 1197. Greedy by value per kg would give 1189 (0.7% less).
+B  Routes: 5 closure waves. HQ reaches 132 of 132 places with all roads open and 3 after the last wave.
+     none    110: cost 2016 (131 roads); 80: cost 580 (40 roads); 105: cost 1563 (103 roads)
+     wave 1  110: no route; 80: no route; 105: no route
+     wave 2  110: no route; 80: no route; 105: no route
+     wave 3  110: no route; 80: no route; 105: no route
+     wave 4  110: no route; 80: no route; 105: no route
+     wave 5  110: no route; 80: no route; 105: no route
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 10 hour(s) away with all roads open; 1 loaded crate(s) would spoil on the way (value 37).
+F  Cable: after the last wave 3 places can be linked with 2 roads, total cable cost 157 (with all roads open: 132 places, cost 6574).
+C  Rescue windows: staff 25 of 113 windows at most (compatible). With values, the best total is 1055 using 25 windows (greedy by value would be 57.6% lower).
+D  Alarms: 770 alarms, answered by tick 769. Longest waiting line 219, mean wait 107.0 ticks (0.2 for priority 8 to 10, 129.3 for the rest).
+E  Radio: 3 of 6 phrases occur (counts [26, 1, 1, 0, 0, 0]). Reports differ by 13 edits (bound 13). Huffman code: 37089 bits instead of 44850 (saves 17.3%).
+G  Chains and cuts: 53 stages need 262876 multiplications (left to right: 1305900). Drum of length 71: best price 1704 (greedy: 1704).
+H  Hard questions: safety rules sat (30 switches, 123 rules); ration selection found (target 7255); tour through 12 sites: length 3748 by held-karp (exact) (planted tour 3748); sensors: cover of size at most 11 found (size 11) (2-approximation gives 22).
+I  Nearest sites: closest pair is sites 5 and 11, squared distance 7565. Checksum: product of two 440-digit numbers has 880 digits.
+
+All 35 runs passed their checks.

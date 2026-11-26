@@ -1,0 +1,18 @@
+LIFELINE relief plan - case 51-06 (tier S, Delta Flood)
+
+A  Truck: load 4 of 15 crates, 35 of 35 kg, total value 231. Greedy by value per kg would give 222 (3.9% less).
+B  Routes: 3 closure waves. HQ reaches 9 of 9 places with all roads open and 7 after the last wave.
+     none    6: cost 63 (2 roads); 7: cost 57 (3 roads); 5: cost 37 (2 roads)
+     wave 1  6: no route; 7: cost 57 (3 roads); 5: cost 37 (2 roads)
+     wave 2  6: no route; 7: cost 57 (3 roads); 5: cost 37 (2 roads)
+     wave 3  6: no route; 7: cost 123 (4 roads); 5: cost 103 (3 roads)
+   Nearest target is about 1 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 7 places can be linked with 6 roads, total cable cost 294 (with all roads open: 9 places, cost 330).
+C  Rescue windows: staff 7 of 14 windows at most (compatible). With values, the best total is 427 using 7 windows (greedy by value would be 20.8% lower).
+D  Alarms: 18 alarms, answered by tick 17. Longest waiting line 8, mean wait 3.4 ticks (0.0 for priority 8 to 10, 4.8 for the rest).
+E  Radio: 5 of 6 phrases occur (counts [2, 1, 1, 1, 0, 1]). Reports differ by 1 edits (bound 1). Huffman code: 1996 bits instead of 2544 (saves 21.5%).
+G  Chains and cuts: 4 stages need 55232 multiplications (left to right: 91392). Drum of length 5: best price 870 (greedy: 870).
+H  Hard questions: safety rules sat (11 switches, 58 rules); ration selection found (target 2229); tour through 6 sites: length 1860 by held-karp (exact) (planted tour 1860); sensors: cover of size at most 5 found (size 5) (2-approximation gives 10).
+I  Nearest sites: closest pair is sites 3 and 5, squared distance 2248. Checksum: product of two 120-digit numbers has 240 digits.
+
+All 43 runs passed their checks.

@@ -1,0 +1,20 @@
+LIFELINE relief plan - case 51-44 (tier L, Coastal Cyclone)
+
+A  Truck: load 494 of 1084 crates, 3693 of 3693 kg, total value 25350. Greedy by value per kg would give 25345 (0.0% less).
+B  Routes: 4 closure waves. HQ reaches 619 of 619 places with all roads open and 564 after the last wave.
+     none    21: cost 193 (9 roads); 338: cost 291 (7 roads); 38: cost 187 (4 roads)
+     wave 1  21: cost 193 (9 roads); 338: cost 291 (7 roads); 38: cost 187 (4 roads)
+     wave 2  21: cost 193 (9 roads); 338: cost 291 (7 roads); 38: cost 399 (13 roads)
+     wave 3  21: cost 244 (7 roads); 338: cost 297 (6 roads); 38: cost 399 (13 roads)
+     wave 4  21: cost 244 (7 roads); 338: cost 297 (6 roads); 38: cost 399 (13 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.6 times the cheapest.
+   Nearest target is about 4 hour(s) away with all roads open; 2 loaded crate(s) would spoil on the way (value 130).
+F  Cable: after the last wave 564 places can be linked with 563 roads, total cable cost 24449 (with all roads open: 619 places, cost 24987).
+C  Rescue windows: staff 25 of 1558 windows at most (compatible). With values, the best total is 1379 using 24 windows (greedy by value would be 71.0% lower).
+D  Alarms: 3326 alarms, answered by tick 3325. Longest waiting line 1477, mean wait 740.9 ticks (0.3 for priority 8 to 10, 916.4 for the rest).
+E  Radio: 4 of 6 phrases occur (counts [25, 1, 0, 1, 0, 1]). Reports differ by 186 edits (bound 186). Huffman code: 136070 bits instead of 153954 (saves 11.6%).
+G  Chains and cuts: 221 stages need 1192522 multiplications (left to right: 31476329). Drum of length 1464: best price 8784 (greedy: 8784).
+H  Hard questions: safety rules sat (39 switches, 169 rules); ration selection found (target 8485); tour through 284 sites: length 17796 by nn + 2-opt (planted tour 17796); sensors: cover of size at most 83 found (size 83) (2-approximation gives 162).
+I  Nearest sites: closest pair is sites 199 and 263, squared distance 1. Checksum: product of two 8672-digit numbers has 17344 digits.
+
+All 35 runs passed their checks.

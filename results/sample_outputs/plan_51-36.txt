@@ -1,0 +1,21 @@
+LIFELINE relief plan - case 51-36 (tier M, Delta Flood)
+
+A  Truck: load 79 of 138 crates, 631 of 631 kg, total value 4027. Greedy by value per kg would give 4024 (0.1% less).
+B  Routes: 5 closure waves. HQ reaches 98 of 98 places with all roads open and 68 after the last wave.
+     none    58: cost 168 (6 roads); 7: cost 123 (2 roads); 55: cost 21 (1 road)
+     wave 1  58: cost 168 (6 roads); 7: cost 123 (2 roads); 55: cost 21 (1 road)
+     wave 2  58: cost 220 (5 roads); 7: cost 123 (2 roads); 55: cost 21 (1 road)
+     wave 3  58: cost 220 (5 roads); 7: cost 123 (2 roads); 55: cost 21 (1 road)
+     wave 4  58: cost 345 (10 roads); 7: cost 123 (2 roads); 55: cost 21 (1 road)
+     wave 5  58: cost 345 (10 roads); 7: cost 123 (2 roads); 55: cost 21 (1 road)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.3 times the cheapest.
+   Nearest target is about 1 hour(s) away with all roads open; 0 loaded crate(s) would spoil on the way (value 0).
+F  Cable: after the last wave 68 places can be linked with 67 roads, total cable cost 3410 (with all roads open: 98 places, cost 4158).
+C  Rescue windows: staff 25 of 124 windows at most (compatible). With values, the best total is 897 using 20 windows (greedy by value would be 50.2% lower).
+D  Alarms: 236 alarms, answered by tick 235. Longest waiting line 63, mean wait 30.2 ticks (0.2 for priority 8 to 10, 38.7 for the rest).
+E  Radio: 5 of 6 phrases occur (counts [1, 1, 1, 0, 1, 1]). Reports differ by 7 edits (bound 7). Huffman code: 9307 bits instead of 12024 (saves 22.6%).
+G  Chains and cuts: 37 stages need 293058 multiplications (left to right: 5609743). Drum of length 80: best price 1360 (greedy: 1360).
+H  Hard questions: safety rules sat (32 switches, 187 rules); ration selection found (target 4735); tour through 10 sites: length 2730 by held-karp (exact) (planted tour 2730); sensors: cover of size at most 4 found (size 4) (2-approximation gives 8).
+I  Nearest sites: closest pair is sites 2 and 4, squared distance 4625. Checksum: product of two 1104-digit numbers has 2207 digits.
+
+All 35 runs passed their checks.

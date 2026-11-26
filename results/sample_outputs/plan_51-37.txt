@@ -1,0 +1,21 @@
+LIFELINE relief plan - case 51-37 (tier M, Mountain Earthquake)
+
+A  Truck: load 75 of 112 crates, 727 of 727 kg, total value 4349. Greedy by value per kg would give 4345 (0.1% less).
+B  Routes: 5 closure waves. HQ reaches 64 of 64 places with all roads open and 45 after the last wave.
+     none    36: cost 321 (11 roads); 44: cost 161 (5 roads); 51: cost 174 (6 roads)
+     wave 1  36: cost 321 (11 roads); 44: cost 161 (5 roads); 51: cost 174 (6 roads)
+     wave 2  36: cost 321 (11 roads); 44: cost 161 (5 roads); 51: cost 174 (6 roads)
+     wave 3  36: cost 343 (9 roads); 44: no route; 51: cost 174 (6 roads)
+     wave 4  36: cost 343 (9 roads); 44: no route; 51: cost 188 (6 roads)
+     wave 5  36: cost 343 (9 roads); 44: no route; 51: cost 188 (6 roads)
+     Fewest roads is not cheapest: the fewest-roads route can cost 1.1 times the cheapest.
+   Nearest target is about 3 hour(s) away with all roads open; 2 loaded crate(s) would spoil on the way (value 152).
+F  Cable: after the last wave 45 places can be linked with 44 roads, total cable cost 2179 (with all roads open: 64 places, cost 2668).
+C  Rescue windows: staff 48 of 286 windows at most (compatible). With values, the best total is 1679 using 43 windows (greedy by value would be 59.1% lower).
+D  Alarms: 262 alarms, answered by tick 274. Longest waiting line 111, mean wait 65.4 ticks (22.8 for priority 8 to 10, 121.6 for the rest).
+E  Radio: 2 of 6 phrases occur (counts [16, 3, 0, 0, 0, 0]). Reports differ by 10 edits (bound 10). Huffman code: 16924 bits instead of 22680 (saves 25.4%).
+G  Chains and cuts: 34 stages need 660288 multiplications (left to right: 2468268). Drum of length 154: best price 3542 (greedy: 3542).
+H  Hard questions: safety rules sat (23 switches, 120 rules); ration selection found (target 9294); tour through 12 sites: length 3662 by held-karp (exact) (planted tour 3980); sensors: cover of size at most 3 found (size 3) (2-approximation gives 6).
+I  Nearest sites: closest pair is sites 2 and 4, squared distance 3392. Checksum: product of two 896-digit numbers has 1792 digits.
+
+All 35 runs passed their checks.
